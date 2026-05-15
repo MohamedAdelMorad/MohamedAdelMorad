@@ -7,7 +7,7 @@ I am a Computer Science & AI student at Menoufia National University, focused on
 - 🎓 **Education:** CS & AI Student at Menoufia National University (GPA: 3.13).
 - 🏛️ **Leadership:** Serving as **Class Leader** at MNU, coordinating administrative and student union tasks.
 - 🏆 **Competitive Programming:** Active trainee at **ICPC Menoufia Community**, focusing on advanced data structures and algorithms.
-- 🌍 **Languages:** Arabic (Native), English (Fluent), Russian (Intermediate & Music Lover), German (Beginner).
+- 🌍 **Languages:** Arabic (Native), English (Fluent), Russian (Beginner & Music Lover), German (Beginner).
 
 ---
 
