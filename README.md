@@ -4,7 +4,7 @@
 
 I am a Computer Science & AI student at Menoufia National University, focused on building robust software solutions and mastering algorithmic challenges. I bridge the gap between low-level logic design and high-level AI applications.
 
-- 🎓 **Education:** CS & AI Student at Menoufia National University (GPA: 3.13).
+- 🎓 **Education:** CS & AI Student at Menoufia National University (GPA: 3.23).
 - 🏛️ **Leadership:** Serving as **Class Leader** at MNU, coordinating administrative and student union tasks.
 - 🏆 **Competitive Programming:** Active trainee at **ICPC Menoufia Community**, focusing on advanced data structures and algorithms.
 - 🌍 **Languages:** Arabic (Native), English (Fluent), Russian (Beginner & Music Lover), German (Beginner).
@@ -14,7 +14,7 @@ I am a Computer Science & AI student at Menoufia National University, focused on
 ### 🛠️ Tech Stack & Skills
 
 - **Programming Languages:**
-  - `Proficient:` Java, Python, C++, Dart.
+  - `Proficient:` Java, Python, C++.
   - `Web:` HTML5, CSS3.
 - **Hardware & Logic:**
   - Logic Design & Digital Circuits (Architecture using NAND-gate logic).
