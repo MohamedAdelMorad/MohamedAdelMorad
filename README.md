@@ -1,55 +1,28 @@
-# Hi there, I'm Mohamed Adel! 👋
+# Mohamed Adel Morad
 
-### 🚀 Software Engineer & AI Student | Technical Leader | Problem Solver
+Computer Science student at the Faculty of Computers and Artificial Intelligence, Menoufia National University, in the machine intelligence (ذكاء الآلة) program. Most of my work is Python.
 
-I am a Computer Science & AI student at Menoufia National University, focused on building robust software solutions and mastering algorithmic challenges. I bridge the gap between low-level logic design and high-level AI applications.
+## Course projects
 
-- 🎓 **Education:** CS & AI Student at Menoufia National University (GPA: 3.23).
-- 🏛️ **Leadership:** Serving as **Class Leader** at MNU, coordinating administrative and student union tasks.
-- 🏆 **Competitive Programming:** Active trainee at **ICPC Menoufia Community**, focusing on advanced data structures and algorithms.
-- 🌍 **Languages:** Arabic (Native), English (Fluent), Russian (Beginner & Music Lover), German (Beginner).
+| Repository | What it is |
+| --- | --- |
+| [adult-income-classification](https://github.com/MohamedAdelMorad/adult-income-classification) | Data cleaning, exploratory analysis and scikit-learn classification on the UCI Adult income dataset, with a local browser interface. Course: Introduction to Data Science. |
+| [math3-numerical-analysis-toolkit](https://github.com/MohamedAdelMorad/math3-numerical-analysis-toolkit) | Implementations and comparison tests for seven numerical-analysis topics, with an interactive browser interface. Course: Math 3, Numerical Analysis. |
+| [python-fundamentals-tasks](https://github.com/MohamedAdelMorad/python-fundamentals-tasks) | Python OOP tasks: a banking system, ticket booking and matrix operations. Course: Programming 1 (OOP). |
+| [EV-Market-Analysis-System](https://github.com/MohamedAdelMorad/EV-Market-Analysis-System) | Desktop app for EV market data analysis with pandas, seaborn and matplotlib. Course: Probability and Statistics. |
+| [Cryptographic-Tool-Python](https://github.com/MohamedAdelMorad/Cryptographic-Tool-Python) | GUI tool for Affine and RSA encryption with step-by-step math. Course: Applied Number Theory. |
 
----
+## Other coursework
 
-### 🛠️ Tech Stack & Skills
+- AI food-waste reduction concept for restaurants (inventory optimisation).
+- Full subtractor built from NAND gates (logic design).
+- Personal branding portfolio website.
 
-- **Programming Languages:**
-  - `Proficient:` Java, Python, C++.
-  - `Web:` HTML5, CSS3.
-- **Hardware & Logic:**
-  - Logic Design & Digital Circuits (Architecture using NAND-gate logic).
-  - PC Optimization & Hardware Diagnostics.
-- **Tools & Productivity:**
-  - Git, GitHub, VS Code, PyCharm.
-  - Digital Marketing & Branding Specialist.
+## Languages
 
----
+Python is my main language; Java, C++ and HTML/CSS come from coursework. Arabic (native), English (fluent), Russian and German (beginner).
 
-### 📂 Featured Projects
+## Contact
 
-*   **EV Market Analysis System:** A Python-based tool using **Pandas** and **Tkinter** for statistical analysis and visualization of electric vehicle market trends.
-*   **Cryptographic Tool:** A GUI application implementing classical **Affine ciphers** and the **RSA asymmetric algorithm**, bridging mathematical theory with software implementation.
-*   **AI Food Waste Reducer:** An AI-driven strategic project focused on inventory optimization for restaurants using sales data and environmental factors.
-*   **Full Subtractor (Logic Design):** A hardware-level project implementing a full subtractor using exclusively **NAND gates**.
-*   **Personal Branding Portfolio:** A custom-built website showcasing the intersection of software engineering and digital marketing.
-
----
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedadelmorad&show_icons=true&theme=tokyonight" alt="Mohamed's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedadelmorad&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-### 📫 Let's Connect!
-- 💼 [LinkedIn](https://www.linkedin.com/in/mohamedadelmorad/)
-- 📧 [Email](mailto:m.morad2007@yahoo.com)
-- 📸 [Instagram](https://www.instagram.com/mohamedadelmorad)
-
----
-
-<p align="center">
-  <i>"Combining logic with creativity to build the future of AI."</i>
-</p>
+- LinkedIn: [mohamedadelmorad](https://www.linkedin.com/in/mohamedadelmorad/)
+- Email: m.morad2007@yahoo.com
