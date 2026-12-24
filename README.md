@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1500&color=1F6FEB&center=true&vCenter=true&width=820&lines=Mohamed+Adel+Morad;Vice+President+of+Google+Developer+Groups+On+Campus;Python+projects+for+data+analysis+and+machine+learning" alt="Mohamed Adel Morad, Vice President of Google Developer Groups On Campus at Menoufia National University" />
-</p>
+# Mohamed Adel Morad
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/MohamedAdelMorad/MohamedAdelMorad/main/divider.svg" alt="" />
@@ -35,4 +33,4 @@ Python, pandas, NumPy, matplotlib, seaborn, scikit-learn, Tkinter, and HTML, CSS
 ## Contact
 
 - LinkedIn: [mohamedadelmorad](https://www.linkedin.com/in/mohamedadelmorad/)
-- Email: m.morad2007@yahoo.com
+- Email: eng.mohamed.adel.2007@gmail.com
