@@ -1,26 +1,24 @@
 # Mohamed Adel Morad
 
-Computer Science student at the Faculty of Computers and Artificial Intelligence, Menoufia National University, in the machine intelligence (ذكاء الآلة) program. Most of my work is Python.
+Computer Science student at Menoufia National University, in the machine intelligence program at the Faculty of Computers and Artificial Intelligence. I build Python projects for my courses: data analysis and machine learning, numerical methods, and small desktop and browser tools.
 
-## Course projects
+## Education
 
-| Repository | What it is |
-| --- | --- |
-| [adult-income-classification](https://github.com/MohamedAdelMorad/adult-income-classification) | Data cleaning, exploratory analysis and scikit-learn classification on the UCI Adult income dataset, with a local browser interface. Course: Introduction to Data Science. |
-| [math3-numerical-analysis-toolkit](https://github.com/MohamedAdelMorad/math3-numerical-analysis-toolkit) | Implementations and comparison tests for seven numerical-analysis topics, with an interactive browser interface. Course: Math 3, Numerical Analysis. |
-| [python-fundamentals-tasks](https://github.com/MohamedAdelMorad/python-fundamentals-tasks) | Python OOP tasks: a banking system, ticket booking and matrix operations. Course: Programming 1 (OOP). |
-| [EV-Market-Analysis-System](https://github.com/MohamedAdelMorad/EV-Market-Analysis-System) | Desktop app for EV market data analysis with pandas, seaborn and matplotlib. Course: Probability and Statistics. |
-| [Cryptographic-Tool-Python](https://github.com/MohamedAdelMorad/Cryptographic-Tool-Python) | GUI tool for Affine and RSA encryption with step-by-step math. Course: Applied Number Theory. |
+**Menoufia National University** — Faculty of Computers and Artificial Intelligence, machine intelligence program (ذكاء الآلة).
 
-## Other coursework
+GPA 3.23. Class leader at the faculty, and a trainee at the ICPC Menoufia Community.
 
-- AI food-waste reduction concept for restaurants (inventory optimisation).
-- Full subtractor built from NAND gates (logic design).
-- Personal branding portfolio website.
+## Projects
 
-## Languages
+- **[adult-income-classification](https://github.com/MohamedAdelMorad/adult-income-classification)** — Cleans, analyses and models the UCI Adult income dataset, with a six-step command-line workflow and a local browser interface for the results. *Course:* Introduction to Data Science. *Technologies:* Python, pandas, NumPy, matplotlib, scikit-learn.
+- **[math3-numerical-analysis-toolkit](https://github.com/MohamedAdelMorad/math3-numerical-analysis-toolkit)** — Implements seven numerical-analysis methods with comparison tests, plots, and a browser interface for trying your own inputs. *Course:* Math 3, Numerical Analysis. *Technologies:* Python, NumPy, matplotlib.
+- **[EV-Market-Analysis-System](https://github.com/MohamedAdelMorad/EV-Market-Analysis-System)** — Desktop application that merges several EV market CSV files, computes descriptive statistics and plots the results. *Course:* Probability and Statistics. *Technologies:* Python, pandas, seaborn, matplotlib, Tkinter.
+- **[Cryptographic-Tool-Python](https://github.com/MohamedAdelMorad/Cryptographic-Tool-Python)** — GUI tool for Affine and RSA encryption that shows the mathematical steps behind each result. *Course:* Applied Number Theory. *Technologies:* Python, Tkinter.
+- **[python-fundamentals-tasks](https://github.com/MohamedAdelMorad/python-fundamentals-tasks)** — Object-oriented Python exercises: a banking system, ticket booking, and matrix operations. *Course:* Programming 1 (OOP). *Technologies:* Python standard library.
 
-Python is my main language; Java, C++ and HTML/CSS come from coursework. Arabic (native), English (fluent), Russian and German (beginner).
+## Skills
+
+Python, pandas, NumPy, matplotlib, seaborn, scikit-learn, Tkinter, and HTML, CSS and JavaScript for the two browser interfaces.
 
 ## Contact
 
