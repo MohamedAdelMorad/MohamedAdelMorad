@@ -1,12 +1,24 @@
-# Mohamed Adel Morad
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&pause=1500&color=1F6FEB&center=true&vCenter=true&width=820&lines=Mohamed+Adel+Morad;Vice+President+of+Google+Developer+Groups+On+Campus;Python+projects+for+data+analysis+and+machine+learning" alt="Mohamed Adel Morad, Vice President of Google Developer Groups On Campus at Menoufia National University" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MohamedAdelMorad/MohamedAdelMorad/main/divider.svg" alt="" />
+</p>
 
 Computer Science student at Menoufia National University, in the machine intelligence program at the Faculty of Computers and Artificial Intelligence. I build Python projects for my courses: data analysis and machine learning, numerical methods, and small desktop and browser tools.
 
 ## Education
 
-**Menoufia National University** — Faculty of Computers and Artificial Intelligence, machine intelligence program (ذكاء الآلة).
+**Menoufia National University** — Faculty of Computers and Artificial Intelligence, machine intelligence program.
 
-GPA 3.23. Class leader at the faculty, and a trainee at the ICPC Menoufia Community.
+GPA 3.23.
+
+## Leadership
+
+- **Vice President**, Google Developer Groups On Campus at Menoufia National University
+- **Class leader**, Faculty of Computers and Artificial Intelligence
+- **Trainee**, ICPC Menoufia Community
 
 ## Projects
 
